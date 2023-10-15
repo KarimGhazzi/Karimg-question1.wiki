@@ -1,7 +1,7 @@
 Welcome to the Karimg-question1 wiki!
 
-#INTRODUCTION
-#Objective
+# INTRODUCTION
+# Objective
 We need to implement several changes to the bank account management system. Before going live in production, the webapp is placed into a UAT environment for testing
 
 #New capabilities and characteristics
